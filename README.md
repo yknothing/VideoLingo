@@ -145,7 +145,7 @@ For detailed installation, API configuration, and batch mode instructions, pleas
 
 ## 📄 License
 
-This project is licensed under the Apache 2.0 License. Special thanks to the following open source projects for their contributions:
+This project is a fork of [Huanshere/VideoLingo](https://github.com/Huanshere/VideoLingo). The upstream material remains licensed under the Apache 2.0 License, and the upstream license text is kept verbatim in [LICENSE](LICENSE). Modifications and additions in this fork owned by yknothing are licensed under the MIT + NO CLAUDE License (MITNC-1.0), included in the same LICENSE file. Special thanks to the following open source projects for their contributions:
 
 [whisperX](https://github.com/m-bain/whisperX), [yt-dlp](https://github.com/yt-dlp/yt-dlp), [json_repair](https://github.com/mangiucugna/json_repair), [BELLE](https://github.com/LianjiaTech/BELLE)
 

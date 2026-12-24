@@ -143,7 +143,7 @@ Pour des instructions détaillées sur l'installation, la configuration de l'API
 
 ## 📄 Licence
 
-Ce projet est sous licence Apache 2.0. Remerciements spéciaux aux projets open source suivants pour leurs contributions :
+Ce projet est un fork de [Huanshere/VideoLingo](https://github.com/Huanshere/VideoLingo). Le contenu d'origine (upstream) reste sous licence Apache 2.0, et le texte de la licence d'origine est conservé tel quel dans [LICENSE](LICENSE). Les modifications et ajouts de ce fork appartenant à yknothing sont sous la MIT + NO CLAUDE License (MITNC-1.0), incluse dans le même fichier LICENSE. Remerciements spéciaux aux projets open source suivants pour leurs contributions :
 
 [whisperX](https://github.com/m-bain/whisperX), [yt-dlp](https://github.com/yt-dlp/yt-dlp), [json_repair](https://github.com/mangiucugna/json_repair), [BELLE](https://github.com/LianjiaTech/BELLE)
 
