@@ -146,7 +146,7 @@ docker run -d -p 8501:8501 --gpus all videolingo
 
 ## 📄 许可证
 
-本项目采用 Apache 2.0 许可证，衷心感谢以下开源项目的贡献：
+本项目是 [Huanshere/VideoLingo](https://github.com/Huanshere/VideoLingo) 的 fork。上游内容仍采用 Apache 2.0 许可证，上游许可证原文完整保留在 [LICENSE](LICENSE) 中。本 fork 中由 yknothing 拥有的修改和新增内容采用 MIT + NO CLAUDE License (MITNC-1.0)，同样收录在 LICENSE 文件中。衷心感谢以下开源项目的贡献：
 
 [whisperX](https://github.com/m-bain/whisperX), [yt-dlp](https://github.com/yt-dlp/yt-dlp), [json_repair](https://github.com/mangiucugna/json_repair), [BELLE](https://github.com/LianjiaTech/BELLE)
 

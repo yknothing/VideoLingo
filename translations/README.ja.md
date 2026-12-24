@@ -143,7 +143,7 @@ VideoLingoはOpenAIライクなAPI形式と様々なTTSインターフェース�
 
 ## 📄 ライセンス
 
-このプロジェクトはApache 2.0ライセンスの下で提供されています。以下のオープンソースプロジェクトの貢献に特別な感謝を表します：
+このプロジェクトは[Huanshere/VideoLingo](https://github.com/Huanshere/VideoLingo)のフォークです。アップストリームの内容は引き続きApache 2.0ライセンスの下で提供され、アップストリームのライセンス本文は[LICENSE](LICENSE)にそのまま保持されています。このフォークにおけるyknothingが権利を持つ変更および追加部分は、同じLICENSEファイルに含まれるMIT + NO CLAUDE License (MITNC-1.0)の下で提供されます。以下のオープンソースプロジェクトの貢献に特別な感謝を表します：
 
 [whisperX](https://github.com/m-bain/whisperX), [yt-dlp](https://github.com/yt-dlp/yt-dlp), [json_repair](https://github.com/mangiucugna/json_repair), [BELLE](https://github.com/LianjiaTech/BELLE)
 

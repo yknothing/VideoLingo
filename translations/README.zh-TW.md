@@ -143,7 +143,7 @@ VideoLingo 支持 OpenAI 格式的 API 和各種 TTS 接口：
 
 ## 📄 許可證
 
-本項目採用 Apache 2.0 許可證。特別感謝以下開源項目的貢獻：
+本項目是 [Huanshere/VideoLingo](https://github.com/Huanshere/VideoLingo) 的 fork。上游內容仍採用 Apache 2.0 許可證，上游許可證原文完整保留在 [LICENSE](LICENSE) 中。本 fork 中由 yknothing 擁有的修改和新增內容採用 MIT + NO CLAUDE License (MITNC-1.0)，同樣收錄在 LICENSE 文件中。特別感謝以下開源項目的貢獻：
 
 [whisperX](https://github.com/m-bain/whisperX)、[yt-dlp](https://github.com/yt-dlp/yt-dlp)、[json_repair](https://github.com/mangiucugna/json_repair)、[BELLE](https://github.com/LianjiaTech/BELLE)
 
